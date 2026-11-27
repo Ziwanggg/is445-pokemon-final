@@ -264,7 +264,7 @@ for pokemon in ["Zekrom", "Reshiram"]:
     )
     st.altair_chart(version_chart, use_container_width=True)
     
-    st.caption("Visualization by Zi Wang · [View chart code](https://github.com/Ziwanggg/is445-pokemon-final/blob/main/app.py#L189-L265)")
+    st.caption("Visualization by Zi Wang · [View chart code](https://github.com/Ziwanggg/is445-pokemon-final/blob/main/app.py#L#L189-L265)")
 
     columns = st.columns(len(versions))
     for column, card in zip(columns, versions.itertuples(index=False)):
